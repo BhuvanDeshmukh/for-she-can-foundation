@@ -1,0 +1,255 @@
+/* ========================= */
+/* GLOBAL STYLING */
+/* ========================= */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #ffe5ec, #fff0f5);
+    color: #333;
+    overflow-x: hidden;
+}
+
+/* ========================= */
+/* CONTAINER */
+/* ========================= */
+
+.container{
+    margin-top: 40px;
+}
+
+/* ========================= */
+/* NAVBAR */
+/* ========================= */
+
+nav{
+    background: white;
+    border-radius: 15px;
+    padding: 10px;
+}
+
+.nav-link{
+    color: #c9184a !important;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.nav-link:hover{
+    color: #ff006e !important;
+    transform: scale(1.05);
+}
+
+/* ========================= */
+/* HERO SECTION */
+/* ========================= */
+
+.display-4{
+    color: #c9184a;
+    margin-bottom: 20px;
+}
+
+.text-body-emphasis{
+    color: #c9184a !important;
+}
+
+.lead{
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+/* ========================= */
+/* ABOUT SECTION */
+/* ========================= */
+
+section h2{
+    color: #ff006e;
+    margin-top: 20px;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+section h1{
+    color: #d63384;
+    margin-bottom: 15px;
+}
+
+/* ========================= */
+/* IMAGE STYLING */
+/* ========================= */
+
+img{
+    width: 100%;
+    height: auto;
+    border-radius: 20px;
+    transition: 0.4s;
+}
+
+img:hover{
+    transform: scale(1.03);
+}
+
+.shadow-lg{
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2) !important;
+}
+
+/* ========================= */
+/* BUTTONS */
+/* ========================= */
+
+.btn-primary{
+    background: linear-gradient(45deg,#ff4d6d,#ff758f);
+    border: none;
+    transition: 0.3s;
+}
+
+.btn-primary:hover{
+    background: linear-gradient(45deg,#e63956,#ff4d6d);
+    transform: translateY(-3px);
+}
+
+.btn-outline-secondary{
+    transition: 0.3s;
+}
+
+.btn-outline-secondary:hover{
+    background: #ff4d6d;
+    color: white;
+    border-color: #ff4d6d;
+    transform: translateY(-3px);
+}
+
+.btn-light{
+    transition: 0.3s;
+}
+
+.btn-light:hover{
+    background: #ff4d6d !important;
+    color: white !important;
+    transform: translateY(-3px);
+}
+
+/* ========================= */
+/* JOIN SECTION */
+/* ========================= */
+
+main{
+    background: linear-gradient(to right,#ffccd5,#fff0f3);
+    padding: 60px 30px;
+    text-align: center;
+    margin-top: 50px;
+    border-radius: 20px;
+}
+
+main h1{
+    color: #c9184a;
+    margin-bottom: 25px;
+    font-weight: bold;
+}
+
+/* ========================= */
+/* FOOTER */
+/* ========================= */
+
+footer{
+    background: #222;
+    color: white;
+    padding: 25px;
+    margin-top: 40px;
+}
+
+footer p{
+    color: white !important;
+}
+
+/* ========================= */
+/* CARD STYLE EFFECT */
+/* ========================= */
+
+.row{
+    background: white;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+.row:hover{
+    transform: translateY(-5px);
+}
+
+/* ========================= */
+/* RESPONSIVE DESIGN */
+/* ========================= */
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+    .display-4{
+        font-size: 32px;
+        text-align: center;
+    }
+
+    .lead{
+        font-size: 16px;
+        text-align: center;
+    }
+
+    section h1{
+        font-size: 28px;
+    }
+
+    nav{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .btn{
+        width: 100%;
+        margin-bottom: 10px;
+    }
+
+    .row{
+        padding: 20px !important;
+    }
+
+    main{
+        padding: 40px 20px;
+    }
+
+}
+
+/* TABLET */
+
+@media(min-width:769px) and (max-width:1024px){
+
+    .display-4{
+        font-size: 42px;
+    }
+
+    .lead{
+        font-size: 17px;
+    }
+
+    nav{
+        justify-content: center;
+    }
+
+}
+
+/* LAPTOP */
+
+@media(min-width:1025px){
+
+    .display-4{
+        font-size: 55px;
+    }
+
+    .lead{
+        font-size: 19px;
+    }
+
+}
